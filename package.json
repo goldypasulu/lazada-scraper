@@ -1,0 +1,29 @@
+{
+  "name": "lazada-scraper",
+  "version": "1.0.0",
+  "description": "Production-grade Lazada Indonesia scraper engine",
+  "type": "module",
+  "main": "manual-run-lazada.js",
+  "scripts": {
+    "scrape": "node manual-run-lazada.js",
+    "open-browser": "node open-browser.js",
+    "test": "node test-selectors.js"
+  },
+  "keywords": [
+    "lazada",
+    "scraper",
+    "puppeteer",
+    "indonesia",
+    "e-commerce"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "cheerio": "^1.0.0-rc.12",
+    "pino": "^8.16.2",
+    "pino-pretty": "^10.2.3",
+    "puppeteer": "^21.6.1",
+    "puppeteer-extra": "^3.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

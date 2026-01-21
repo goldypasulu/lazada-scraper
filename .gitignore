@@ -1,0 +1,26 @@
+# Dependencies
+node_modules/
+
+# Chrome profile (contains session data)
+chrome-profile/
+
+# Results
+result_*.json
+
+# Logs
+*.log
+
+# Environment
+.env
+.env.local
+
+# Error screenshots
+error-*.png
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
